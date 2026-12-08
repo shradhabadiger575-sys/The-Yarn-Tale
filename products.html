@@ -1,0 +1,411 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Explore handmade crochet gifts, flowers, plushies and accessories from The Yarn Tale.">
+
+  <title>Shop | The Yarn Tale</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement">
+    Thoughtfully handmade. Made to be treasured.
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+
+    <a class="wordmark" href="index.html">
+      The Yarn Tale
+      <span>HANDMADE WITH LOVE</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="products.html">Shop</a>
+      <a href="index.html#our-story">Our Story</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- Shop Introduction -->
+    <section class="shop-intro">
+
+      <p class="eyebrow">THE HANDMADE COLLECTION</p>
+
+      <h1>
+        Little treasures,<br>
+        <em>stitched with love.</em>
+      </h1>
+
+      <p>
+        Each piece is lovingly handmade — a unique little gift
+        for yourself or someone special.
+      </p>
+
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop-section section">
+
+      <!-- Product Count -->
+      <div class="shop-toolbar">
+        <span>Our collection</span>
+        <span id="product-count">12 handmade pieces</span>
+      </div>
+
+      <!-- Category Filters -->
+      <div class="category-filters">
+
+        <button class="filter-btn active" data-filter="all">
+          All
+        </button>
+
+        <button class="filter-btn" data-filter="flowers">
+          Flowers
+        </button>
+
+        <button class="filter-btn" data-filter="plushies">
+          Plushies
+        </button>
+
+        <button class="filter-btn" data-filter="accessories">
+          Accessories
+        </button>
+
+        <button class="filter-btn" data-filter="wearables">
+          Wearables
+        </button>
+
+        <button class="filter-btn" data-filter="home">
+          Home Decor
+        </button>
+
+      </div>
+
+      <!-- Product Grid -->
+      <div class="product-grid">
+
+        <!-- 1. Tulip Bouquet -->
+        <article class="product-card" data-category="flowers">
+
+          <div class="product-image">
+            <img src="tulip.jpg" alt="Crochet tulip bouquet in soft pastel colors">
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h2>Tulip Bouquet</h2>
+              <p class="product-type">Handmade flowers</p>
+            </div>
+
+            <strong>₹999</strong>
+          </div>
+
+          <a class="product-order" href="contact.html">
+            Enquire about this piece <span>↗</span>
+          </a>
+
+        </article>
+
+        <!-- 2. Froggy Friend -->
+        <article class="product-card" data-category="plushies">
+
+          <div class="product-image">
+            <img src="frog.jpg" alt="Small green crochet frog plush">
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h2>Froggy Friend</h2>
+              <p class="product-type">Crochet plushie</p>
+            </div>
+
+            <strong>₹799</strong>
+          </div>
+
+          <a class="product-order" href="contact.html">
+            Enquire about this piece <span>↗</span>
+          </a>
+
+        </article>
+
+        <!-- 3. Sunflower Bag -->
+        <article class="product-card" data-category="accessories">
+
+          <div class="product-image">
+            <img src="sunflower bag.jpg" alt="Crochet sunflower shoulder bag">
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h2>Sunflower Bag</h2>
+              <p class="product-type">Everyday accessory</p>
+            </div>
+
+            <strong>₹1,299</strong>
+          </div>
+
+          <a class="product-order" href="contact.html">
+            Enquire about this piece <span>↗</span>
+          </a>
+
+        </article>
+
+        <!-- 4. Heart Keychain -->
+        <article class="product-card" data-category="accessories">
+
+          <div class="product-image">
+            <img src="heart keychain.jpg" alt="Pink and red crochet heart keychain">
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h2>Heart Keychain</h2>
+              <p class="product-type">Tiny handmade gift</p>
+            </div>
+
+            <strong>₹199</strong>
+          </div>
+
+          <a class="product-order" href="contact.html">
+            Enquire about this piece <span>↗</span>
+          </a>
+
+        </article>
+
+        <!-- 5. Crochet Bunny -->
+        <article class="product-card" data-category="plushies">
+
+          <div class="product-image">
+            <img src="bunny.jpg" alt="Handmade crochet bunny plush">
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h2>Crochet Bunny</h2>
+              <p class="product-type">Crochet plushie</p>
+            </div>
+
+            <strong>₹999</strong>
+          </div>
+
+          <a class="product-order" href="contact.html">
+            Enquire about this piece <span>↗</span>
+          </a>
+
+        </article>
+
+        <!-- 6. Daisy Coaster -->
+        <article class="product-card" data-category="home">
+
+          <div class="product-image">
+            <img src="daisy coaster.jpg" alt="Crochet daisy flower coaster">
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h2>Daisy Coaster</h2>
+              <p class="product-type">Handmade home decor</p>
+            </div>
+
+            <strong>₹299</strong>
+          </div>
+
+          <a class="product-order" href="contact.html">
+            Enquire about this piece <span>↗</span>
+          </a>
+
+        </article>
+
+        <!-- 7. Daisy Keychain -->
+        <article class="product-card" data-category="accessories">
+
+          <div class="product-image">
+            <img src="Daisy keychain.jpg" alt="Handmade crochet daisy keychain">
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h2>Daisy Keychain</h2>
+              <p class="product-type">Tiny handmade gift</p>
+            </div>
+
+            <strong>₹199</strong>
+          </div>
+
+          <a class="product-order" href="contact.html">
+            Enquire about this piece <span>↗</span>
+          </a>
+
+        </article>
+
+        <!-- 8. Bunny Bag Charm -->
+        <article class="product-card" data-category="accessories">
+
+          <div class="product-image">
+            <img src="bunny bag charm.jpg" alt="Crochet bunny bag charm">
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h2>Bunny Bag Charm</h2>
+              <p class="product-type">Cute bag accessory</p>
+            </div>
+
+            <strong>₹349</strong>
+          </div>
+
+          <a class="product-order" href="contact.html">
+            Enquire about this piece <span>↗</span>
+          </a>
+
+        </article>
+
+        <!-- 9. Strawberry Plushie -->
+        <article class="product-card" data-category="plushies">
+
+          <div class="product-image">
+            <img src="strawberry plushie.jpg" alt="Handmade crochet strawberry plushie">
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h2>Strawberry Plushie</h2>
+              <p class="product-type">Crochet companion</p>
+            </div>
+
+            <strong>₹399</strong>
+          </div>
+
+          <a class="product-order" href="contact.html">
+            Enquire about this piece <span>↗</span>
+          </a>
+
+        </article>
+
+        <!-- 10. Floral Scrunchie -->
+        <article class="product-card" data-category="accessories">
+
+          <div class="product-image">
+            <img src="floral scrunchie.jpg" alt="Pastel handmade crochet floral scrunchie">
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h2>Floral Scrunchie</h2>
+              <p class="product-type">Handmade hair accessory</p>
+            </div>
+
+            <strong>₹249</strong>
+          </div>
+
+          <a class="product-order" href="contact.html">
+            Enquire about this piece <span>↗</span>
+          </a>
+
+        </article>
+
+        <!-- 11. Crochet Cardigan -->
+        <article class="product-card" data-category="wearables">
+
+          <div class="product-image">
+            <img src="cardigan.jpg" alt="Handmade crochet cardigan in a soft pastel style">
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h2>Crochet Cardigan</h2>
+              <p class="product-type">Wearable crochet</p>
+            </div>
+
+            <strong>₹2,499</strong>
+          </div>
+
+          <a class="product-order" href="contact.html">
+            Enquire about this piece <span>↗</span>
+          </a>
+
+        </article>
+
+        <!-- 12. Mogra Gajra -->
+        <article class="product-card" data-category="flowers">
+
+          <div class="product-image">
+            <img src="gajra.jpg" alt="Traditional handmade crochet mogra gajra">
+          </div>
+
+          <div class="product-info">
+            <div>
+              <h2>Mogra Gajra</h2>
+              <p class="product-type">Floral hair accessory</p>
+            </div>
+
+            <strong>₹399</strong>
+          </div>
+
+          <a class="product-order" href="contact.html">
+            Enquire about this piece <span>↗</span>
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- Custom Order -->
+    <section class="closing-note">
+      <p>Have a custom idea in mind?</p>
+      <a class="button button-light" href="contact.html">
+        Let's make it together
+      </a>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+
+    <a class="wordmark footer-wordmark" href="index.html">
+      The Yarn Tale
+      <span>HANDMADE WITH LOVE</span>
+    </a>
+
+    <p>Little handmade things, made with love ♡</p>
+
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://www.instagram.com/theyarn.tale/" target="_blank" rel="noopener">
+        Instagram
+      </a>
+    </div>
+
+    <small>© 2026 The Yarn Tale. Made with love, just for you.</small>
+
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+  <script src="products.js"></script>
+
+</body>
+</html>
+```
